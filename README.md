@@ -2,7 +2,7 @@
 
 Yoga Glow folds a whole yoga class video into about 30 seconds of timelapse, so the clip shows the entire session, not just the first half-minute. Everything happens on your iPhone: no upload, no account, and it works offline. It also has a built-in yoga practice timer.
 
-[Website](https://sona-orbit.github.io/yoga-glow/) · [App Store](https://apps.apple.com/app/id6828426612) · [Support](https://sona-orbit.github.io/yoga-glow/support/) · [Privacy](https://sona-orbit.github.io/yoga-glow/privacy/)
+[Website](https://sonaorbit.app/yoga-glow/) · [App Store](https://apps.apple.com/app/id6828426612) · [Support](https://sonaorbit.app/yoga-glow/support/) · [Privacy](https://sonaorbit.app/yoga-glow/privacy/)
 
 ## Features
 
@@ -16,11 +16,11 @@ Yoga Glow folds a whole yoga class video into about 30 seconds of timelapse, so 
 
 ## Guides
 
-- [Turn a Yoga Class Video Into a 30-Second iPhone Timelapse](https://sona-orbit.github.io/yoga-glow/blog/yoga-practice-timelapse-and-timer-iphone/)
+- [Turn a Yoga Class Video Into a 30-Second iPhone Timelapse](https://sonaorbit.app/yoga-glow/blog/yoga-practice-timelapse-and-timer-iphone/)
 
 ## About this repository
 
-- Source of the Yoga Glow website, served by GitHub Pages at https://sona-orbit.github.io/yoga-glow/
+- Source of the Yoga Glow website, served by GitHub Pages at https://sonaorbit.app/yoga-glow/
 - Pages in English, 繁體中文, 简体中文, 日本語, 한국어, ไทย, Español, Deutsch, Français, Português (Brasil) and Tiếng Việt.
 - Static HTML/CSS, no build step on this repository.
 - Published by Sona Orbit. Issues and pull requests are turned off.
